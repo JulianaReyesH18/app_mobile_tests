@@ -1,0 +1,6 @@
+framework module rn_pdf_thumbnail {
+  umbrella header "rn-pdf-thumbnail-umbrella.h"
+
+  export *
+  module * { export * }
+}

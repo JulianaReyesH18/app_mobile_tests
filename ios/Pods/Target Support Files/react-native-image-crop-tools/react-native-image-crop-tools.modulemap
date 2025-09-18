@@ -1,0 +1,6 @@
+framework module react_native_image_crop_tools {
+  umbrella header "react-native-image-crop-tools-umbrella.h"
+
+  export *
+  module * { export * }
+}

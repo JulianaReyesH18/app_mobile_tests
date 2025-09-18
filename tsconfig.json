@@ -1,0 +1,21 @@
+{
+  "extends": "@react-native/typescript-config/tsconfig.json",
+  "compilerOptions": {
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "baseUrl": "./",
+    "strict": true,
+    "moduleResolution": "bundler",
+    "paths": {
+      "@app/*": ["app/*"],
+      "@assets/*": ["assets/*"],
+      "@libs/*": ["app/common/libs/*"],
+      "@common/*": ["app/common/*"],
+      "@constants/*": ["app/common/constants/*"],
+      "@components/*": ["app/common/components/*"],
+      "@common/*": ["app/common/*"],
+      "@mocks/*": ["mocks/*"],
+      "styles": ["./tailwind.ts"]
+    }
+  }
+}

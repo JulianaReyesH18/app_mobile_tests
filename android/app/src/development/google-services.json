@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "29905325418",
+    "project_id": "tech-orbidi-development",
+    "storage_bucket": "tech-orbidi-development.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29905325418:android:3b5448ec220ab496e1e913",
+        "android_client_info": {
+          "package_name": "com.app_mobile"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj7RMJVRMIqp7g_xodWjI3k7Fu8ycxSQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:29905325418:android:d0cd8307e46cb0a9e1e913",
+        "android_client_info": {
+          "package_name": "com.orbidi.app.development"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCj7RMJVRMIqp7g_xodWjI3k7Fu8ycxSQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

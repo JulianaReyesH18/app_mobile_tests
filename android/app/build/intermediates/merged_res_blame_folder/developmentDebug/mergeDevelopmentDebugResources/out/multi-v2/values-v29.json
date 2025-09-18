@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.app_mobile.app-mergeDevelopmentDebugResources-66:/values-v29/values-v29.xml",
+            "map": [
+                {
+                    "source": "/Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-bootsplash/android/build/intermediates/packaged_res/debug/packageDebugResources/values-v29/values-v29.xml",
+                    "from": {
+                        "startLines": "2,5",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,205",
+                        "endLines": "4,15",
+                        "endColumns": "12,12",
+                        "endOffsets": "200,847"
+                    }
+                }
+            ]
+        }
+    ]
+}

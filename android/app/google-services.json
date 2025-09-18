@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1053228734634",
+    "project_id": "tech-orbidi",
+    "storage_bucket": "tech-orbidi.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1053228734634:android:71f89149858abe0795d8d3",
+        "android_client_info": {
+          "package_name": "com.orbidi.app.production"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqawaVJ4FCNXxi19e9Yppz2n4J_DezdGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

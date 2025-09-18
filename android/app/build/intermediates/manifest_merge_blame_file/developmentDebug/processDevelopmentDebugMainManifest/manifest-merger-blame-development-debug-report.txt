@@ -1,0 +1,1068 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.orbidi.app.development"
+4    android:versionCode="77"
+5    android:versionName="1.0.74" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="22"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:3:5-67
+11-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:3:22-64
+12    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+12-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:4:5-80
+12-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:4:22-77
+13    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+13-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:5:5-81
+13-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:5:22-78
+14    <uses-permission android:name="android.permission.DOWNLOAD_WITHOUT_NOTIFICATION" />
+14-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:6:5-88
+14-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:6:22-85
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:7:5-76
+15-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:7:22-74
+16    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+16-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:8:5-71
+16-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:8:22-68
+17    <uses-permission android:name="android.permission.VIBRATE" />
+17-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:9:5-66
+17-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:9:22-63
+18
+19    <uses-feature
+19-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:11:5-87
+20        android:name="android.hardware.vibrator"
+20-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:11:19-59
+21        android:required="false" />
+21-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:11:60-84
+22
+23    <queries>
+23-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-17:15
+24        <intent>
+24-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-10:18
+25            <action android:name="org.chromium.intent.action.PAY" />
+25-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-69
+25-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:21-66
+26        </intent>
+27        <intent>
+27-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:9-13:18
+28            <action android:name="org.chromium.intent.action.IS_READY_TO_PAY" />
+28-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-81
+28-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:21-78
+29        </intent>
+30        <intent>
+30-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:9-16:18
+31            <action android:name="org.chromium.intent.action.UPDATE_PAYMENT_DETAILS" />
+31-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:13-88
+31-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:21-85
+32        </intent>
+33        <intent>
+33-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:10:9-16:18
+34            <action android:name="android.intent.action.GET_CONTENT" />
+34-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:11:13-72
+34-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:11:21-69
+35
+36            <category android:name="android.intent.category.OPENABLE" />
+36-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:13:13-73
+36-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:13:23-70
+37
+38            <data android:mimeType="*/*" />
+38-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:38:11-47
+39        </intent>
+40        <intent>
+40-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:17:9-19:18
+41            <action android:name="android.media.action.IMAGE_CAPTURE" />
+41-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:18:13-73
+41-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:18:21-70
+42        </intent> <!-- Needs to be explicitly declared on Android R+ -->
+43        <package android:name="com.google.android.apps.maps" />
+43-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:9-64
+43-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:33:18-61
+44    </queries>
+45
+46    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+46-->[:react-native-community_netinfo] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-79
+46-->[:react-native-community_netinfo] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:22-76
+47    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+47-->[:react-native-community_netinfo] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-76
+47-->[:react-native-community_netinfo] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-community/netinfo/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:22-73
+48    <uses-permission android:name="android.permission.WAKE_LOCK" />
+48-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:5-68
+48-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:22-65
+49    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+49-->[:react-native-keychain] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-keychain/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-72
+49-->[:react-native-keychain] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-keychain/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:22-69
+50    <uses-permission android:name="android.permission.USE_FINGERPRINT" />
+50-->[:react-native-keychain] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-keychain/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-74
+50-->[:react-native-keychain] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-keychain/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:22-71
+51    <!--
+52    This manifest file is used only by Gradle to configure debug-only capabilities
+53    for React Native Apps.
+54    -->
+55    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+55-->[com.facebook.react:react-android:0.73.3] /Users/usuario/.gradle/caches/transforms-4/c6a554005d8362afd7ddb207fafed4a0/transformed/jetified-react-android-0.73.3-debug/AndroidManifest.xml:16:5-78
+55-->[com.facebook.react:react-android:0.73.3] /Users/usuario/.gradle/caches/transforms-4/c6a554005d8362afd7ddb207fafed4a0/transformed/jetified-react-android-0.73.3-debug/AndroidManifest.xml:16:22-75
+56
+57    <uses-feature
+57-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:26:5-28:35
+58        android:glEsVersion="0x00020000"
+58-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:27:9-41
+59        android:required="true" /> <!-- Required by older versions of Google Play services to create IID tokens -->
+59-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:28:9-32
+60    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+60-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:26:5-82
+60-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:26:22-79
+61    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+61-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:25:5-79
+61-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:25:22-76
+62    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION" />
+62-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:26:5-88
+62-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:26:22-85
+63    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID" />
+63-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:27:5-82
+63-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:27:22-79
+64    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE" />
+64-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:26:5-110
+64-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:26:22-107
+65    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+65-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:5-81
+65-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:27:22-78
+66    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+66-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:5-77
+66-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:28:22-74
+67
+68    <permission
+68-->[androidx.core:core:1.13.1] /Users/usuario/.gradle/caches/transforms-4/6589712a5509712ba7cf547abd545d23/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+69        android:name="com.orbidi.app.development.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+69-->[androidx.core:core:1.13.1] /Users/usuario/.gradle/caches/transforms-4/6589712a5509712ba7cf547abd545d23/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+70        android:protectionLevel="signature" />
+70-->[androidx.core:core:1.13.1] /Users/usuario/.gradle/caches/transforms-4/6589712a5509712ba7cf547abd545d23/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+71
+72    <uses-permission android:name="com.orbidi.app.development.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+72-->[androidx.core:core:1.13.1] /Users/usuario/.gradle/caches/transforms-4/6589712a5509712ba7cf547abd545d23/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+72-->[androidx.core:core:1.13.1] /Users/usuario/.gradle/caches/transforms-4/6589712a5509712ba7cf547abd545d23/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+73
+74    <application
+74-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:13:3-47:19
+75        android:name="com.app_mobile.MainApplication"
+75-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:14:7-38
+76        android:allowBackup="false"
+76-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:18:7-34
+77        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+77-->[androidx.core:core:1.13.1] /Users/usuario/.gradle/caches/transforms-4/6589712a5509712ba7cf547abd545d23/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+78        android:debuggable="true"
+79        android:extractNativeLibs="true"
+80        android:icon="@mipmap/ic_launcher"
+80-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:16:7-41
+81        android:label="@string/app_name"
+81-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:15:7-39
+82        android:roundIcon="@mipmap/ic_launcher_round"
+82-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:17:7-52
+83        android:testOnly="true"
+84        android:theme="@style/AppTheme"
+84-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:19:7-38
+85        android:usesCleartextTraffic="true" >
+85-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:20:7-42
+86        <activity
+86-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:21:7-40:18
+87            android:name="com.app_mobile.MainActivity"
+87-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:22:9-37
+88            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+88-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:24:9-118
+89            android:exported="true"
+89-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:27:9-32
+90            android:label="@string/app_name"
+90-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:23:9-41
+91            android:launchMode="singleTask"
+91-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:25:9-40
+92            android:screenOrientation="portrait"
+92-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:28:9-45
+93            android:theme="@style/BootTheme"
+93-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:29:9-41
+94            android:windowSoftInputMode="adjustResize" >
+94-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:26:9-51
+95            <intent-filter>
+95-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:30:9-33:25
+96                <action android:name="android.intent.action.MAIN" />
+96-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:13-65
+96-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:21-62
+97
+98                <category android:name="android.intent.category.LAUNCHER" />
+98-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:32:13-73
+98-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:32:23-70
+99            </intent-filter>
+100            <intent-filter>
+100-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:34:9-39:25
+101                <action android:name="android.intent.action.VIEW" />
+101-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:35:11-63
+101-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:35:19-60
+102
+103                <category android:name="android.intent.category.DEFAULT" />
+103-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:36:11-70
+103-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:36:21-67
+104                <category android:name="android.intent.category.BROWSABLE" />
+104-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:37:11-72
+104-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:37:21-69
+105
+106                <data android:scheme="orbidi-app" />
+106-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:38:11-47
+106-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:38:17-44
+107            </intent-filter>
+108        </activity>
+109
+110        <meta-data
+110-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:41:7-43:52
+111            android:name="com.google.android.geo.API_KEY"
+111-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:42:6-51
+112            android:value="@string/GOOGLE_MAPS_API_KEY" />
+112-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:43:6-49
+113        <meta-data
+113-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:44:6-46:53
+114            android:name="com.google.firebase.messaging.default_notification_icon"
+114-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:45:6-76
+115            android:resource="@drawable/ic_notification" />
+115-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:46:6-50
+116
+117        <provider
+117-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:9-28:20
+118            android:name="com.reactnativecommunity.webview.RNCWebViewFileProvider"
+118-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:21:13-83
+119            android:authorities="com.orbidi.app.development.fileprovider"
+119-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:22:13-64
+120            android:exported="false"
+120-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:13-37
+121            android:grantUriPermissions="true" >
+121-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:13-47
+122            <meta-data
+122-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+123                android:name="android.support.FILE_PROVIDER_PATHS"
+123-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+124                android:resource="@xml/file_provider_paths" />
+124-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+125        </provider>
+126
+127        <meta-data
+127-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:9-14:36
+128            android:name="firebase_analytics_collection_enabled"
+128-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:13-65
+129            android:value="true" />
+129-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:13-33
+130        <meta-data
+130-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:9-17:37
+131            android:name="firebase_analytics_collection_deactivated"
+131-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:13-69
+132            android:value="false" />
+132-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:17:13-34
+133        <meta-data
+133-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:9-20:36
+134            android:name="google_analytics_adid_collection_enabled"
+134-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:13-68
+135            android:value="true" />
+135-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:13-33
+136        <meta-data
+136-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:21:9-23:36
+137            android:name="google_analytics_ssaid_collection_enabled"
+137-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:22:13-69
+138            android:value="true" />
+138-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:13-33
+139        <meta-data
+139-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:9-26:36
+140            android:name="google_analytics_automatic_screen_reporting_enabled"
+140-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-79
+141            android:value="true" />
+141-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:13-33
+142        <meta-data
+142-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:9-29:36
+143            android:name="google_analytics_default_allow_analytics_storage"
+143-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:13-76
+144            android:value="true" />
+144-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:13-33
+145        <meta-data
+145-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:30:9-32:36
+146            android:name="google_analytics_default_allow_ad_storage"
+146-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:31:13-69
+147            android:value="true" />
+147-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:13-33
+148        <meta-data
+148-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:33:9-35:36
+149            android:name="google_analytics_default_allow_ad_user_data"
+149-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:34:13-71
+150            android:value="true" />
+150-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:13-33
+151        <meta-data
+151-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:9-38:36
+152            android:name="google_analytics_default_allow_ad_personalization_signals"
+152-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:13-85
+153            android:value="true" />
+153-->[:react-native-firebase_analytics] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/analytics/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:13-33
+154
+155        <service
+155-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:9-14:40
+156            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingHeadlessService"
+156-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:13-103
+157            android:exported="false" />
+157-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:13-37
+158        <service
+158-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:9-21:19
+159            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingService"
+159-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:13-95
+160            android:exported="false" >
+160-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:17:13-37
+161            <intent-filter>
+161-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:13-20:29
+162                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+162-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:17-78
+162-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:25-75
+163            </intent-filter>
+164        </service>
+165
+166        <receiver
+166-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:9-30:20
+167            android:name="io.invertase.firebase.messaging.ReactNativeFirebaseMessagingReceiver"
+167-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:13-96
+168            android:exported="true"
+168-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-36
+169            android:permission="com.google.android.c2dm.permission.SEND" >
+169-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:13-73
+170            <intent-filter>
+170-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:13-29:29
+171                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+171-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:17-81
+171-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:25-78
+172            </intent-filter>
+173        </receiver>
+174
+175        <meta-data
+175-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:9-34:36
+176            android:name="firebase_messaging_auto_init_enabled"
+176-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:33:13-64
+177            android:value="true" />
+177-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:34:13-33
+178        <meta-data
+178-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:9-37:32
+179            android:name="com.google.firebase.messaging.default_notification_channel_id"
+179-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:13-89
+180            android:value="" />
+180-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:13-29
+181        <meta-data
+181-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:9-40:47
+182            android:name="com.google.firebase.messaging.default_notification_color"
+182-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:13-84
+183            android:resource="@color/white" />
+183-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:40:13-44
+184        <meta-data
+184-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:9-11:36
+185            android:name="app_data_collection_default_enabled"
+185-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-63
+186            android:value="true" />
+186-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-33
+187
+188        <service
+188-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:9-21:19
+189            android:name="com.google.firebase.components.ComponentDiscoveryService"
+189-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:13-84
+190            android:directBootAware="true"
+190-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:13-43
+191            android:exported="false" >
+191-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:13-37
+192            <meta-data
+192-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:13-20:85
+193                android:name="com.google.firebase.components:io.invertase.firebase.app.ReactNativeFirebaseAppRegistrar"
+193-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:17-120
+194                android:value="com.google.firebase.components.ComponentRegistrar" />
+194-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:17-82
+195            <meta-data
+195-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:57:13-59:85
+196                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar"
+196-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:58:17-122
+197                android:value="com.google.firebase.components.ComponentRegistrar" />
+197-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:59:17-82
+198            <meta-data
+198-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:60:13-62:85
+199                android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar"
+199-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:61:17-119
+200                android:value="com.google.firebase.components.ComponentRegistrar" />
+200-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:62:17-82
+201            <meta-data
+201-->[com.google.firebase:firebase-config:22.0.0] /Users/usuario/.gradle/caches/transforms-4/04f68da5c5f3165dd2c3f14e3ff47bf1/transformed/jetified-firebase-config-22.0.0/AndroidManifest.xml:29:13-31:85
+202                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.FirebaseRemoteConfigKtxRegistrar"
+202-->[com.google.firebase:firebase-config:22.0.0] /Users/usuario/.gradle/caches/transforms-4/04f68da5c5f3165dd2c3f14e3ff47bf1/transformed/jetified-firebase-config-22.0.0/AndroidManifest.xml:30:17-128
+203                android:value="com.google.firebase.components.ComponentRegistrar" />
+203-->[com.google.firebase:firebase-config:22.0.0] /Users/usuario/.gradle/caches/transforms-4/04f68da5c5f3165dd2c3f14e3ff47bf1/transformed/jetified-firebase-config-22.0.0/AndroidManifest.xml:31:17-82
+204            <meta-data
+204-->[com.google.firebase:firebase-config:22.0.0] /Users/usuario/.gradle/caches/transforms-4/04f68da5c5f3165dd2c3f14e3ff47bf1/transformed/jetified-firebase-config-22.0.0/AndroidManifest.xml:32:13-34:85
+205                android:name="com.google.firebase.components:com.google.firebase.remoteconfig.RemoteConfigRegistrar"
+205-->[com.google.firebase:firebase-config:22.0.0] /Users/usuario/.gradle/caches/transforms-4/04f68da5c5f3165dd2c3f14e3ff47bf1/transformed/jetified-firebase-config-22.0.0/AndroidManifest.xml:33:17-117
+206                android:value="com.google.firebase.components.ComponentRegistrar" />
+206-->[com.google.firebase:firebase-config:22.0.0] /Users/usuario/.gradle/caches/transforms-4/04f68da5c5f3165dd2c3f14e3ff47bf1/transformed/jetified-firebase-config-22.0.0/AndroidManifest.xml:34:17-82
+207            <meta-data
+207-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:37:13-39:85
+208                android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar"
+208-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:38:17-139
+209                android:value="com.google.firebase.components.ComponentRegistrar" />
+209-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:39:17-82
+210            <meta-data
+210-->[com.google.firebase:firebase-installations:18.0.0] /Users/usuario/.gradle/caches/transforms-4/594381b19e007ff19f16468ae7884fcd/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:15:13-17:85
+211                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar"
+211-->[com.google.firebase:firebase-installations:18.0.0] /Users/usuario/.gradle/caches/transforms-4/594381b19e007ff19f16468ae7884fcd/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:16:17-130
+212                android:value="com.google.firebase.components.ComponentRegistrar" />
+212-->[com.google.firebase:firebase-installations:18.0.0] /Users/usuario/.gradle/caches/transforms-4/594381b19e007ff19f16468ae7884fcd/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:17:17-82
+213            <meta-data
+213-->[com.google.firebase:firebase-installations:18.0.0] /Users/usuario/.gradle/caches/transforms-4/594381b19e007ff19f16468ae7884fcd/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:18:13-20:85
+214                android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar"
+214-->[com.google.firebase:firebase-installations:18.0.0] /Users/usuario/.gradle/caches/transforms-4/594381b19e007ff19f16468ae7884fcd/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:19:17-127
+215                android:value="com.google.firebase.components.ComponentRegistrar" />
+215-->[com.google.firebase:firebase-installations:18.0.0] /Users/usuario/.gradle/caches/transforms-4/594381b19e007ff19f16468ae7884fcd/transformed/jetified-firebase-installations-18.0.0/AndroidManifest.xml:20:17-82
+216            <meta-data
+216-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/usuario/.gradle/caches/transforms-4/23145bcbc5da5ced6316077ab9336ba2/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:12:13-14:85
+217                android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar"
+217-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/usuario/.gradle/caches/transforms-4/23145bcbc5da5ced6316077ab9336ba2/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:13:17-116
+218                android:value="com.google.firebase.components.ComponentRegistrar" />
+218-->[com.google.firebase:firebase-common-ktx:21.0.0] /Users/usuario/.gradle/caches/transforms-4/23145bcbc5da5ced6316077ab9336ba2/transformed/jetified-firebase-common-ktx-21.0.0/AndroidManifest.xml:14:17-82
+219            <meta-data
+219-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:35:13-37:85
+220                android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar"
+220-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:36:17-109
+221                android:value="com.google.firebase.components.ComponentRegistrar" />
+221-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:37:17-82
+222            <meta-data
+222-->[com.google.firebase:firebase-abt:21.1.1] /Users/usuario/.gradle/caches/transforms-4/8d9b8a27931272bd8ca909a524dda9dc/transformed/jetified-firebase-abt-21.1.1/AndroidManifest.xml:12:13-14:85
+223                android:name="com.google.firebase.components:com.google.firebase.abt.component.AbtRegistrar"
+223-->[com.google.firebase:firebase-abt:21.1.1] /Users/usuario/.gradle/caches/transforms-4/8d9b8a27931272bd8ca909a524dda9dc/transformed/jetified-firebase-abt-21.1.1/AndroidManifest.xml:13:17-109
+224                android:value="com.google.firebase.components.ComponentRegistrar" />
+224-->[com.google.firebase:firebase-abt:21.1.1] /Users/usuario/.gradle/caches/transforms-4/8d9b8a27931272bd8ca909a524dda9dc/transformed/jetified-firebase-abt-21.1.1/AndroidManifest.xml:14:17-82
+225            <meta-data
+225-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/usuario/.gradle/caches/transforms-4/f7e8cea61caa40646efbe9d8a0664791/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:25:13-27:85
+226                android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
+226-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/usuario/.gradle/caches/transforms-4/f7e8cea61caa40646efbe9d8a0664791/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:26:17-115
+227                android:value="com.google.firebase.components.ComponentRegistrar" />
+227-->[com.google.firebase:firebase-datatransport:18.2.0] /Users/usuario/.gradle/caches/transforms-4/f7e8cea61caa40646efbe9d8a0664791/transformed/jetified-firebase-datatransport-18.2.0/AndroidManifest.xml:27:17-82
+228        </service>
+229
+230        <provider
+230-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:9-27:38
+231            android:name="io.invertase.firebase.app.ReactNativeFirebaseAppInitProvider"
+231-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:13-88
+232            android:authorities="com.orbidi.app.development.reactnativefirebaseappinitprovider"
+232-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-86
+233            android:exported="false"
+233-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:13-37
+234            android:initOrder="99" />
+234-->[:react-native-firebase_app] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/app/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:13-35
+235
+236        <meta-data
+236-->[:sentry_react-native] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@sentry/react-native/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:9-13:37
+237            android:name="io.sentry.auto-init"
+237-->[:sentry_react-native] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@sentry/react-native/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-47
+238            android:value="false" />
+238-->[:sentry_react-native] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@sentry/react-native/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:13-34
+239
+240        <provider
+240-->[:react-native-blob-util] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:9-43:20
+241            android:name="com.ReactNativeBlobUtil.Utils.FileProvider"
+241-->[:react-native-blob-util] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:36:13-70
+242            android:authorities="com.orbidi.app.development.provider"
+242-->[:react-native-blob-util] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:13-60
+243            android:exported="false"
+243-->[:react-native-blob-util] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:13-37
+244            android:grantUriPermissions="true" >
+244-->[:react-native-blob-util] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-blob-util/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:13-47
+245            <meta-data
+245-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+246                android:name="android.support.FILE_PROVIDER_PATHS"
+246-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+247                android:resource="@xml/provider_paths" />
+247-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+248        </provider>
+249        <provider
+249-->[:react-native-file-viewer] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-file-viewer/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-16:20
+250            android:name="com.vinzscam.reactnativefileviewer.FileProvider"
+250-->[:react-native-file-viewer] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-file-viewer/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-75
+251            android:authorities="com.orbidi.app.development.provider"
+251-->[:react-native-file-viewer] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-file-viewer/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-60
+252            android:exported="false"
+252-->[:react-native-file-viewer] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-file-viewer/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-37
+253            android:grantUriPermissions="true" >
+253-->[:react-native-file-viewer] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-file-viewer/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-47
+254            <meta-data
+254-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+255                android:name="android.support.FILE_PROVIDER_PATHS"
+255-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+256                android:resource="@xml/file_viewer_provider_paths" />
+256-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+257        </provider>
+258        <provider
+258-->[:react-native-image-picker] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-16:20
+259            android:name="com.imagepicker.ImagePickerProvider"
+259-->[:react-native-image-picker] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-63
+260            android:authorities="com.orbidi.app.development.imagepickerprovider"
+260-->[:react-native-image-picker] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-71
+261            android:exported="false"
+261-->[:react-native-image-picker] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-37
+262            android:grantUriPermissions="true" >
+262-->[:react-native-image-picker] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-image-picker/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-47
+263            <meta-data
+263-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+264                android:name="android.support.FILE_PROVIDER_PATHS"
+264-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+265                android:resource="@xml/imagepicker_provider_paths" />
+265-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+266        </provider>
+267        <provider
+267-->[:react-native-share] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:9-16:20
+268            android:name="cl.json.RNShareFileProvider"
+268-->[:react-native-share] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:13-55
+269            android:authorities="com.orbidi.app.development.rnshare.fileprovider"
+269-->[:react-native-share] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:13-72
+270            android:exported="false"
+270-->[:react-native-share] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-37
+271            android:grantUriPermissions="true" >
+271-->[:react-native-share] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-share/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-47
+272            <meta-data
+272-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+273                android:name="android.support.FILE_PROVIDER_PATHS"
+273-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+274                android:resource="@xml/share_download_paths" />
+274-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+275        </provider>
+276
+277        <activity
+277-->[com.facebook.react:react-android:0.73.3] /Users/usuario/.gradle/caches/transforms-4/c6a554005d8362afd7ddb207fafed4a0/transformed/jetified-react-android-0.73.3-debug/AndroidManifest.xml:19:9-21:40
+278            android:name="com.facebook.react.devsupport.DevSettingsActivity"
+278-->[com.facebook.react:react-android:0.73.3] /Users/usuario/.gradle/caches/transforms-4/c6a554005d8362afd7ddb207fafed4a0/transformed/jetified-react-android-0.73.3-debug/AndroidManifest.xml:20:13-77
+279            android:exported="false" />
+279-->[com.facebook.react:react-android:0.73.3] /Users/usuario/.gradle/caches/transforms-4/c6a554005d8362afd7ddb207fafed4a0/transformed/jetified-react-android-0.73.3-debug/AndroidManifest.xml:21:13-37
+280
+281        <provider
+281-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:23:9-31:20
+282            android:name="com.canhub.cropper.CropFileProvider"
+282-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:24:13-63
+283            android:authorities="com.orbidi.app.development.cropper.fileprovider"
+283-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:25:13-72
+284            android:exported="false"
+284-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:26:13-37
+285            android:grantUriPermissions="true" >
+285-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:27:13-47
+286            <meta-data
+286-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:13-27:63
+287                android:name="android.support.FILE_PROVIDER_PATHS"
+287-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:17-67
+288                android:resource="@xml/library_file_paths" />
+288-->[:react-native-webview] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/react-native-webview/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:17-60
+289        </provider>
+290
+291        <activity
+291-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:33:9-35:39
+292            android:name="com.canhub.cropper.CropImageActivity"
+292-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:34:13-64
+293            android:exported="true" /> <!-- This is here because the library did not update yet to Android 12 so we force the exported value when merging manifests -->
+293-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:35:13-36
+294        <activity
+294-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:38:9-45:20
+295            android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+295-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:39:13-99
+296            android:exported="true"
+296-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:40:13-36
+297            android:theme="@android:style/Theme" >
+297-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:41:13-49
+298            <intent-filter>
+298-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:42:13-44:29
+299                <action android:name="android.intent.action.MAIN" />
+299-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:13-65
+299-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:21-62
+300            </intent-filter>
+301        </activity>
+302        <activity
+302-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:46:9-53:20
+303            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+303-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:47:13-95
+304            android:exported="true"
+304-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:48:13-36
+305            android:theme="@android:style/Theme" >
+305-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:49:13-49
+306            <intent-filter>
+306-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:42:13-44:29
+307                <action android:name="android.intent.action.MAIN" />
+307-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:13-65
+307-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:21-62
+308            </intent-filter>
+309        </activity>
+310        <activity
+310-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:54:9-61:20
+311            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+311-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:55:13-103
+312            android:exported="true"
+312-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:56:13-36
+313            android:theme="@android:style/Theme.Dialog" >
+313-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:57:13-56
+314            <intent-filter>
+314-->[com.github.CanHub:Android-Image-Cropper:4.1.0] /Users/usuario/.gradle/caches/transforms-4/3bd7d70ac4bbc32bcb121a2662164ea9/transformed/jetified-Android-Image-Cropper-4.1.0/AndroidManifest.xml:42:13-44:29
+315                <action android:name="android.intent.action.MAIN" />
+315-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:13-65
+315-->/Users/usuario/Documents/QA_practices/app_mobile/android/app/src/main/AndroidManifest.xml:31:21-62
+316            </intent-filter>
+317        </activity>
+318
+319        <meta-data
+319-->[com.google.maps.android:android-maps-utils:3.8.2] /Users/usuario/.gradle/caches/transforms-4/100f4cabfc0401c5116d236c1a099d26/transformed/jetified-android-maps-utils-3.8.2/AndroidManifest.xml:8:9-10:69
+320            android:name="com.google.android.gms.version"
+320-->[com.google.maps.android:android-maps-utils:3.8.2] /Users/usuario/.gradle/caches/transforms-4/100f4cabfc0401c5116d236c1a099d26/transformed/jetified-android-maps-utils-3.8.2/AndroidManifest.xml:9:13-58
+321            android:value="@integer/google_play_services_version" /> <!-- Needs to be explicitly declared on P+ -->
+321-->[com.google.maps.android:android-maps-utils:3.8.2] /Users/usuario/.gradle/caches/transforms-4/100f4cabfc0401c5116d236c1a099d26/transformed/jetified-android-maps-utils-3.8.2/AndroidManifest.xml:10:13-66
+322        <uses-library
+322-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:39:9-41:40
+323            android:name="org.apache.http.legacy"
+323-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:40:13-50
+324            android:required="false" />
+324-->[com.google.android.gms:play-services-maps:18.2.0] /Users/usuario/.gradle/caches/transforms-4/5de4bd5f644d259abb0770232ae54aa8/transformed/jetified-play-services-maps-18.2.0/AndroidManifest.xml:41:13-37
+325
+326        <activity
+326-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:23:9-27:75
+327            android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity"
+327-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:24:13-93
+328            android:excludeFromRecents="true"
+328-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:25:13-46
+329            android:exported="false"
+329-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:26:13-37
+330            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+330-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:27:13-72
+331        <!--
+332            Service handling Google Sign-In user revocation. For apps that do not integrate with
+333            Google Sign-In, this service will never be started.
+334        -->
+335        <service
+335-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:33:9-37:51
+336            android:name="com.google.android.gms.auth.api.signin.RevocationBoundService"
+336-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:34:13-89
+337            android:exported="true"
+337-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:35:13-36
+338            android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION"
+338-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:36:13-107
+339            android:visibleToInstantApps="true" />
+339-->[com.google.android.gms:play-services-auth:21.2.0] /Users/usuario/.gradle/caches/transforms-4/e83a047dc3554e990445a01141b52d84/transformed/jetified-play-services-auth-21.2.0/AndroidManifest.xml:37:13-48
+340
+341        <receiver
+341-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:29:9-40:20
+342            android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver"
+342-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:30:13-78
+343            android:exported="true"
+343-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:31:13-36
+344            android:permission="com.google.android.c2dm.permission.SEND" >
+344-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:32:13-73
+345            <intent-filter>
+345-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:13-29:29
+346                <action android:name="com.google.android.c2dm.intent.RECEIVE" />
+346-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:17-81
+346-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:25-78
+347            </intent-filter>
+348
+349            <meta-data
+349-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:37:13-39:40
+350                android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED"
+350-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:38:17-92
+351                android:value="true" />
+351-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:39:17-37
+352        </receiver>
+353        <!--
+354             FirebaseMessagingService performs security checks at runtime,
+355             but set to not exported to explicitly avoid allowing another app to call it.
+356        -->
+357        <service
+357-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:46:9-53:19
+358            android:name="com.google.firebase.messaging.FirebaseMessagingService"
+358-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:47:13-82
+359            android:directBootAware="true"
+359-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:48:13-43
+360            android:exported="false" >
+360-->[com.google.firebase:firebase-messaging:24.0.0] /Users/usuario/.gradle/caches/transforms-4/072111290bf4c267ffa4838d34cbc971/transformed/jetified-firebase-messaging-24.0.0/AndroidManifest.xml:49:13-37
+361            <intent-filter android:priority="-500" >
+361-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:13-20:29
+362                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+362-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:17-78
+362-->[:react-native-firebase_messaging] /Users/usuario/Documents/QA_practices/app_mobile/node_modules/@react-native-firebase/messaging/android/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:25-75
+363            </intent-filter>
+364        </service>
+365
+366        <activity
+366-->[com.google.android.gms:play-services-base:18.3.0] /Users/usuario/.gradle/caches/transforms-4/3d01f4113e81978b2167017aabf91d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:9-22:45
+367            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+367-->[com.google.android.gms:play-services-base:18.3.0] /Users/usuario/.gradle/caches/transforms-4/3d01f4113e81978b2167017aabf91d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:20:19-85
+368            android:exported="false"
+368-->[com.google.android.gms:play-services-base:18.3.0] /Users/usuario/.gradle/caches/transforms-4/3d01f4113e81978b2167017aabf91d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:22:19-43
+369            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+369-->[com.google.android.gms:play-services-base:18.3.0] /Users/usuario/.gradle/caches/transforms-4/3d01f4113e81978b2167017aabf91d8c/transformed/jetified-play-services-base-18.3.0/AndroidManifest.xml:21:19-78
+370
+371        <property
+371-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:30:9-32:61
+372            android:name="android.adservices.AD_SERVICES_CONFIG"
+372-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:31:13-65
+373            android:resource="@xml/ga_ad_services_config" />
+373-->[com.google.android.gms:play-services-measurement-api:22.0.2] /Users/usuario/.gradle/caches/transforms-4/1f669c60b2dae9a801e567901042be71/transformed/jetified-play-services-measurement-api-22.0.2/AndroidManifest.xml:32:13-58
+374
+375        <provider
+375-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:23:9-28:39
+376            android:name="com.google.firebase.provider.FirebaseInitProvider"
+376-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:24:13-77
+377            android:authorities="com.orbidi.app.development.firebaseinitprovider"
+377-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:25:13-72
+378            android:directBootAware="true"
+378-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:26:13-43
+379            android:exported="false"
+379-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:27:13-37
+380            android:initOrder="100" />
+380-->[com.google.firebase:firebase-common:21.0.0] /Users/usuario/.gradle/caches/transforms-4/08d2fe036b14f186da71317e513ae294/transformed/jetified-firebase-common-21.0.0/AndroidManifest.xml:28:13-36
+381
+382        <receiver
+382-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:29:9-33:20
+383            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
+383-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:30:13-85
+384            android:enabled="true"
+384-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:31:13-35
+385            android:exported="false" >
+385-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:32:13-37
+386        </receiver>
+387
+388        <service
+388-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:35:9-38:40
+389            android:name="com.google.android.gms.measurement.AppMeasurementService"
+389-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:36:13-84
+390            android:enabled="true"
+390-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:37:13-35
+391            android:exported="false" />
+391-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:38:13-37
+392        <service
+392-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:39:9-43:72
+393            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
+393-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:40:13-87
+394            android:enabled="true"
+394-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:41:13-35
+395            android:exported="false"
+395-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:42:13-37
+396            android:permission="android.permission.BIND_JOB_SERVICE" />
+396-->[com.google.android.gms:play-services-measurement:22.0.2] /Users/usuario/.gradle/caches/transforms-4/09b2af10dd7652930b3c148172abbb37/transformed/jetified-play-services-measurement-22.0.2/AndroidManifest.xml:43:13-69
+397
+398        <uses-library
+398-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/usuario/.gradle/caches/transforms-4/3fd4172275ff49a8d05ab5eb8ef1459f/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:23:9-25:40
+399            android:name="android.ext.adservices"
+399-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/usuario/.gradle/caches/transforms-4/3fd4172275ff49a8d05ab5eb8ef1459f/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:24:13-50
+400            android:required="false" />
+400-->[androidx.privacysandbox.ads:ads-adservices:1.0.0-beta05] /Users/usuario/.gradle/caches/transforms-4/3fd4172275ff49a8d05ab5eb8ef1459f/transformed/jetified-ads-adservices-1.0.0-beta05/AndroidManifest.xml:25:13-37
+401
+402        <provider
+402-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:31:9-39:20
+403            android:name="androidx.startup.InitializationProvider"
+403-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:32:13-67
+404            android:authorities="com.orbidi.app.development.androidx-startup"
+404-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:33:13-68
+405            android:exported="false" >
+405-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:34:13-37
+406            <meta-data
+406-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:36:13-38:52
+407                android:name="androidx.work.WorkManagerInitializer"
+407-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:37:17-68
+408                android:value="androidx.startup" />
+408-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:38:17-49
+409            <meta-data
+409-->[androidx.emoji2:emoji2:1.2.0] /Users/usuario/.gradle/caches/transforms-4/98930a44ecdfa429086b7f620d9276cd/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+410                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+410-->[androidx.emoji2:emoji2:1.2.0] /Users/usuario/.gradle/caches/transforms-4/98930a44ecdfa429086b7f620d9276cd/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+411                android:value="androidx.startup" />
+411-->[androidx.emoji2:emoji2:1.2.0] /Users/usuario/.gradle/caches/transforms-4/98930a44ecdfa429086b7f620d9276cd/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+412            <meta-data
+412-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/usuario/.gradle/caches/transforms-4/abd2260cdc00281c8a9a2dc6302a813d/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+413                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+413-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/usuario/.gradle/caches/transforms-4/abd2260cdc00281c8a9a2dc6302a813d/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+414                android:value="androidx.startup" />
+414-->[androidx.lifecycle:lifecycle-process:2.6.2] /Users/usuario/.gradle/caches/transforms-4/abd2260cdc00281c8a9a2dc6302a813d/transformed/jetified-lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+415            <meta-data
+415-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+416                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+416-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+417                android:value="androidx.startup" />
+417-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+418        </provider>
+419
+420        <service
+420-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:41:9-46:35
+421            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+421-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:42:13-88
+422            android:directBootAware="false"
+422-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:43:13-44
+423            android:enabled="@bool/enable_system_alarm_service_default"
+423-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:44:13-72
+424            android:exported="false" />
+424-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:45:13-37
+425        <service
+425-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:47:9-53:35
+426            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+426-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:48:13-84
+427            android:directBootAware="false"
+427-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:49:13-44
+428            android:enabled="@bool/enable_system_job_service_default"
+428-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:50:13-70
+429            android:exported="true"
+429-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:51:13-36
+430            android:permission="android.permission.BIND_JOB_SERVICE" />
+430-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:52:13-69
+431        <service
+431-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:54:9-59:35
+432            android:name="androidx.work.impl.foreground.SystemForegroundService"
+432-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:55:13-81
+433            android:directBootAware="false"
+433-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:56:13-44
+434            android:enabled="@bool/enable_system_foreground_service_default"
+434-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:57:13-77
+435            android:exported="false" />
+435-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:58:13-37
+436
+437        <receiver
+437-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:61:9-66:35
+438            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+438-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:62:13-88
+439            android:directBootAware="false"
+439-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:63:13-44
+440            android:enabled="true"
+440-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:64:13-35
+441            android:exported="false" />
+441-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:65:13-37
+442        <receiver
+442-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:67:9-77:20
+443            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+443-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:68:13-106
+444            android:directBootAware="false"
+444-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:69:13-44
+445            android:enabled="false"
+445-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:70:13-36
+446            android:exported="false" >
+446-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:71:13-37
+447            <intent-filter>
+447-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:73:13-76:29
+448                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+448-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:17-87
+448-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:74:25-84
+449                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+449-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:17-90
+449-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:75:25-87
+450            </intent-filter>
+451        </receiver>
+452        <receiver
+452-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:78:9-88:20
+453            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+453-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:79:13-104
+454            android:directBootAware="false"
+454-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:80:13-44
+455            android:enabled="false"
+455-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:81:13-36
+456            android:exported="false" >
+456-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:82:13-37
+457            <intent-filter>
+457-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:84:13-87:29
+458                <action android:name="android.intent.action.BATTERY_OKAY" />
+458-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:17-77
+458-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:85:25-74
+459                <action android:name="android.intent.action.BATTERY_LOW" />
+459-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:17-76
+459-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:86:25-73
+460            </intent-filter>
+461        </receiver>
+462        <receiver
+462-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:89:9-99:20
+463            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+463-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:90:13-104
+464            android:directBootAware="false"
+464-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:91:13-44
+465            android:enabled="false"
+465-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:92:13-36
+466            android:exported="false" >
+466-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:93:13-37
+467            <intent-filter>
+467-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:95:13-98:29
+468                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+468-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:17-83
+468-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:96:25-80
+469                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+469-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:17-82
+469-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:97:25-79
+470            </intent-filter>
+471        </receiver>
+472        <receiver
+472-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:100:9-109:20
+473            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+473-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:101:13-103
+474            android:directBootAware="false"
+474-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:102:13-44
+475            android:enabled="false"
+475-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:103:13-36
+476            android:exported="false" >
+476-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:104:13-37
+477            <intent-filter>
+477-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:106:13-108:29
+478                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+478-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:17-79
+478-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:107:25-76
+479            </intent-filter>
+480        </receiver>
+481        <receiver
+481-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:110:9-121:20
+482            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+482-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:111:13-88
+483            android:directBootAware="false"
+483-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:112:13-44
+484            android:enabled="false"
+484-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:113:13-36
+485            android:exported="false" >
+485-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:114:13-37
+486            <intent-filter>
+486-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:116:13-120:29
+487                <action android:name="android.intent.action.BOOT_COMPLETED" />
+487-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:17-79
+487-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:117:25-76
+488                <action android:name="android.intent.action.TIME_SET" />
+488-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:17-73
+488-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:118:25-70
+489                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+489-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:17-81
+489-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:119:25-78
+490            </intent-filter>
+491        </receiver>
+492        <receiver
+492-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:122:9-131:20
+493            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+493-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:123:13-99
+494            android:directBootAware="false"
+494-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:124:13-44
+495            android:enabled="@bool/enable_system_alarm_service_default"
+495-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:125:13-72
+496            android:exported="false" >
+496-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:126:13-37
+497            <intent-filter>
+497-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:128:13-130:29
+498                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+498-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:17-98
+498-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:129:25-95
+499            </intent-filter>
+500        </receiver>
+501        <receiver
+501-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:132:9-142:20
+502            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+502-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:133:13-78
+503            android:directBootAware="false"
+503-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:134:13-44
+504            android:enabled="true"
+504-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:135:13-35
+505            android:exported="true"
+505-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:136:13-36
+506            android:permission="android.permission.DUMP" >
+506-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:137:13-57
+507            <intent-filter>
+507-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:139:13-141:29
+508                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+508-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:17-88
+508-->[androidx.work:work-runtime:2.7.1] /Users/usuario/.gradle/caches/transforms-4/87fa81dddb64986ed0d813806a4b9f85/transformed/work-runtime-2.7.1/AndroidManifest.xml:140:25-85
+509            </intent-filter>
+510        </receiver> <!-- 'android:authorities' must be unique in the device, across all apps -->
+511        <provider
+511-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:12:9-15:40
+512            android:name="io.sentry.android.core.SentryInitProvider"
+512-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:13:13-69
+513            android:authorities="com.orbidi.app.development.SentryInitProvider"
+513-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:14:13-70
+514            android:exported="false" />
+514-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:15:13-37
+515        <provider
+515-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:16:9-20:39
+516            android:name="io.sentry.android.core.SentryPerformanceProvider"
+516-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:17:13-76
+517            android:authorities="com.orbidi.app.development.SentryPerformanceProvider"
+517-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:18:13-77
+518            android:exported="false"
+518-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:19:13-37
+519            android:initOrder="200" />
+519-->[io.sentry:sentry-android-core:7.22.6] /Users/usuario/.gradle/caches/transforms-4/1ee8363c30f65ea1b34fc08ab550fa4d/transformed/jetified-sentry-android-core-7.22.6/AndroidManifest.xml:20:13-36
+520
+521        <receiver
+521-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+522            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+522-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+523            android:directBootAware="false"
+523-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+524            android:enabled="true"
+524-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+525            android:exported="true"
+525-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+526            android:permission="android.permission.DUMP" >
+526-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+527            <intent-filter>
+527-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+528                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+528-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+528-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+529            </intent-filter>
+530            <intent-filter>
+530-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+531                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+531-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+531-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+532            </intent-filter>
+533            <intent-filter>
+533-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+534                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+534-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+534-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+535            </intent-filter>
+536            <intent-filter>
+536-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+537                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+537-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+537-->[androidx.profileinstaller:profileinstaller:1.3.1] /Users/usuario/.gradle/caches/transforms-4/0bae798278b2ed763ff237adb1fb8186/transformed/jetified-profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+538            </intent-filter>
+539        </receiver>
+540
+541        <service
+541-->[androidx.room:room-runtime:2.2.5] /Users/usuario/.gradle/caches/transforms-4/dc70f9483d75745a60be6c6f3c4f73da/transformed/room-runtime-2.2.5/AndroidManifest.xml:25:9-28:40
+542            android:name="androidx.room.MultiInstanceInvalidationService"
+542-->[androidx.room:room-runtime:2.2.5] /Users/usuario/.gradle/caches/transforms-4/dc70f9483d75745a60be6c6f3c4f73da/transformed/room-runtime-2.2.5/AndroidManifest.xml:26:13-74
+543            android:directBootAware="true"
+543-->[androidx.room:room-runtime:2.2.5] /Users/usuario/.gradle/caches/transforms-4/dc70f9483d75745a60be6c6f3c4f73da/transformed/room-runtime-2.2.5/AndroidManifest.xml:27:13-43
+544            android:exported="false" />
+544-->[androidx.room:room-runtime:2.2.5] /Users/usuario/.gradle/caches/transforms-4/dc70f9483d75745a60be6c6f3c4f73da/transformed/room-runtime-2.2.5/AndroidManifest.xml:28:13-37
+545        <service
+545-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/usuario/.gradle/caches/transforms-4/d6055cd954b418aee322d1ac52db8338/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:28:9-34:19
+546            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+546-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/usuario/.gradle/caches/transforms-4/d6055cd954b418aee322d1ac52db8338/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:29:13-103
+547            android:exported="false" >
+547-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/usuario/.gradle/caches/transforms-4/d6055cd954b418aee322d1ac52db8338/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:30:13-37
+548            <meta-data
+548-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/usuario/.gradle/caches/transforms-4/d6055cd954b418aee322d1ac52db8338/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:31:13-33:39
+549                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+549-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/usuario/.gradle/caches/transforms-4/d6055cd954b418aee322d1ac52db8338/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:32:17-94
+550                android:value="cct" />
+550-->[com.google.android.datatransport:transport-backend-cct:3.1.9] /Users/usuario/.gradle/caches/transforms-4/d6055cd954b418aee322d1ac52db8338/transformed/jetified-transport-backend-cct-3.1.9/AndroidManifest.xml:33:17-36
+551        </service>
+552        <service
+552-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/usuario/.gradle/caches/transforms-4/7b5304375a58a3b6dde759348a787e05/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:26:9-30:19
+553            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+553-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/usuario/.gradle/caches/transforms-4/7b5304375a58a3b6dde759348a787e05/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:27:13-117
+554            android:exported="false"
+554-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/usuario/.gradle/caches/transforms-4/7b5304375a58a3b6dde759348a787e05/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:28:13-37
+555            android:permission="android.permission.BIND_JOB_SERVICE" >
+555-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/usuario/.gradle/caches/transforms-4/7b5304375a58a3b6dde759348a787e05/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:29:13-69
+556        </service>
+557
+558        <receiver
+558-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/usuario/.gradle/caches/transforms-4/7b5304375a58a3b6dde759348a787e05/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:32:9-34:40
+559            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+559-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/usuario/.gradle/caches/transforms-4/7b5304375a58a3b6dde759348a787e05/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:33:13-132
+560            android:exported="false" />
+560-->[com.google.android.datatransport:transport-runtime:3.1.9] /Users/usuario/.gradle/caches/transforms-4/7b5304375a58a3b6dde759348a787e05/transformed/jetified-transport-runtime-3.1.9/AndroidManifest.xml:34:13-37
+561
+562        <meta-data
+562-->[com.facebook.soloader:soloader:0.10.5] /Users/usuario/.gradle/caches/transforms-4/ab90abb3e1fb6530360f9bcfd511270d/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:12:9-14:37
+563            android:name="com.facebook.soloader.enabled"
+563-->[com.facebook.soloader:soloader:0.10.5] /Users/usuario/.gradle/caches/transforms-4/ab90abb3e1fb6530360f9bcfd511270d/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:13:13-57
+564            android:value="false" />
+564-->[com.facebook.soloader:soloader:0.10.5] /Users/usuario/.gradle/caches/transforms-4/ab90abb3e1fb6530360f9bcfd511270d/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:14:13-34
+565    </application>
+566
+567</manifest>

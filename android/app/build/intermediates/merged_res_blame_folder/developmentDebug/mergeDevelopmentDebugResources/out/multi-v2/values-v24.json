@@ -1,0 +1,36 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.app_mobile.app-mergeDevelopmentDebugResources-66:/values-v24/values-v24.xml",
+            "map": [
+                {
+                    "source": "/Users/usuario/.gradle/caches/transforms-4/324159c97ba4677aa614ff1db588c6da/transformed/appcompat-1.6.1/res/values-v24/values-v24.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,212",
+                        "endColumns": "156,134",
+                        "endOffsets": "207,342"
+                    }
+                },
+                {
+                    "source": "/Users/usuario/.gradle/caches/transforms-4/0542139710680b6825d2116d3f75ef5f/transformed/jetified-media3-session-1.4.1/res/values-v24/values-v24.xml",
+                    "from": {
+                        "startLines": "2,3,4,5",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "55,121,182,248",
+                        "endColumns": "65,60,65,66",
+                        "endOffsets": "116,177,243,310"
+                    },
+                    "to": {
+                        "startLines": "4,5,6,7",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "347,413,474,540",
+                        "endColumns": "65,60,65,66",
+                        "endOffsets": "408,469,535,602"
+                    }
+                }
+            ]
+        }
+    ]
+}

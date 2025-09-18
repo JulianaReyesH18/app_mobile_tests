@@ -1,0 +1,8 @@
+API_BASE_URL=API_BASE_URL_DEV
+APP_CONFIG=development
+API_BASE_URL_YONE=http:/$()/yonelb-1878370200.us-east-1.elb.amazonaws.com
+API_BASE_URL_YASUO=http:/$()/yasuolb-1898994362.us-east-1.elb.amazonaws.com
+SENTRY_DSN=https:/$()/b15761195c5f6696e54c83ac81237424@o4507187201572864.ingest.us.sentry.io/4507187212517376
+AMPLITUDE_API_KEY=b8bb54798d98a682522fadebcfc948d7
+TRACKING_SERVICE_URL=https:/$()/api.g97.io/ops-integrator' 
+SENTRY_AUTH_TOKEN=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

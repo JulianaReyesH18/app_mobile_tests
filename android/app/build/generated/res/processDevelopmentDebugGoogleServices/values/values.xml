@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">29905325418</string>
+    <string name="google_api_key" translatable="false">AIzaSyCj7RMJVRMIqp7g_xodWjI3k7Fu8ycxSQ8</string>
+    <string name="google_app_id" translatable="false">1:29905325418:android:d0cd8307e46cb0a9e1e913</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCj7RMJVRMIqp7g_xodWjI3k7Fu8ycxSQ8</string>
+    <string name="google_storage_bucket" translatable="false">tech-orbidi-development.appspot.com</string>
+    <string name="project_id" translatable="false">tech-orbidi-development</string>
+</resources>

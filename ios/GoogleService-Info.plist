@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyCMueounFSoKg_Pg8j_Bpf1hm1N7-SEtBg</string>
+	<key>GCM_SENDER_ID</key>
+	<string>1053228734634</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.orbidi.app.production</string>
+	<key>PROJECT_ID</key>
+	<string>tech-orbidi</string>
+	<key>STORAGE_BUCKET</key>
+	<string>tech-orbidi.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:1053228734634:ios:2e8d8f8b197f8a0995d8d3</string>
+</dict>
+</plist>

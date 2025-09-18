@@ -1,0 +1,49 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Geist-Bold.ttf",
+      "sha1": "607fb39841a48949f37edd4b5ad7251c1d5b18ad"
+    },
+    {
+      "path": "assets/fonts/Geist-Light.ttf",
+      "sha1": "eaeb330fd23194e24319afaf069e9efb787bcd86"
+    },
+    {
+      "path": "assets/fonts/Geist-Medium.ttf",
+      "sha1": "1480913dc26581e4cdd2b0347584110d4f145e32"
+    },
+    {
+      "path": "assets/fonts/Geist-Regular.ttf",
+      "sha1": "b2dcda349bad4e1953d5de51196f9fd51410b876"
+    },
+    {
+      "path": "assets/fonts/Geist-SemiBold.ttf",
+      "sha1": "f782392e59d4f28e1046f1da677f23f24799b65a"
+    },
+    {
+      "path": "assets/fonts/Roboto-Regular.ttf",
+      "sha1": "56c5c0d38bde4c1f1549dda43db37b09c608aad3"
+    },
+    {
+      "path": "assets/fonts/Sen-Bold.ttf",
+      "sha1": "d2cddce0e0d4276c685e57c17be144b548272d00"
+    },
+    {
+      "path": "assets/fonts/Sen-ExtraBold.ttf",
+      "sha1": "0c9f08b76aa14c958767359ec63b57ca33b17035"
+    },
+    {
+      "path": "assets/fonts/Sen-Medium.ttf",
+      "sha1": "e2539448179164da98cd436b9e3144f8499d0571"
+    },
+    {
+      "path": "assets/fonts/Sen-Regular.ttf",
+      "sha1": "d58ec79c35b9e6270fbf9a1af019b4b5d50456af"
+    },
+    {
+      "path": "assets/fonts/Sen-SemiBold.ttf",
+      "sha1": "3caeec745e383674fce250b325e485e89b0c0e98"
+    }
+  ]
+}

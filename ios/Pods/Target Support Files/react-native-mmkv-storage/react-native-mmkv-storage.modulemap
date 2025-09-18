@@ -1,0 +1,6 @@
+framework module react_native_mmkv_storage {
+  umbrella header "react-native-mmkv-storage-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bootsplash_background">#0A0C14</color>
+    <integer name="react_native_dev_server_port">8081</integer>
+    <integer name="react_native_inspector_proxy_port">8081</integer>
+    <string name="AMPLITUDE_API_KEY" translatable="false">"b8bb54798d98a682522fadebcfc948d7"</string>
+    <string name="API_BASE_URL" translatable="false">"API_BASE_URL_DEV"</string>
+    <string name="API_BASE_URL_YASUO" translatable="false">"http://yasuolb-1898994362.us-east-1.elb.amazonaws.com"</string>
+    <string name="API_BASE_URL_YONE" translatable="false">"http://yonelb-1878370200.us-east-1.elb.amazonaws.com"</string>
+    <string name="APP_CONFIG" translatable="false">"development"</string>
+    <string name="GOOGLE_MAPS_API_KEY" translatable="false">""</string>
+    <string name="INBOX_MANAGER_BASE_URL" translatable="false">"https://api-dev.orbidi.com"</string>
+    <string name="SENTRY_AUTH_TOKEN" translatable="false">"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"</string>
+    <string name="SENTRY_DSN" translatable="false">"https://b15761195c5f6696e54c83ac81237424@o4507187201572864.ingest.us.sentry.io/4507187212517376"</string>
+    <string name="TRACKING_SERVICE_URL" translatable="false">"https://api.g97.io/ops-integrator"</string>
+    <string name="app_name">ORBIDI</string>
+    <string name="build_config_package" translatable="false">com.app_mobile</string>
+    <string name="gcm_defaultSenderId" translatable="false">29905325418</string>
+    <string name="google_api_key" translatable="false">AIzaSyCj7RMJVRMIqp7g_xodWjI3k7Fu8ycxSQ8</string>
+    <string name="google_app_id" translatable="false">1:29905325418:android:d0cd8307e46cb0a9e1e913</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCj7RMJVRMIqp7g_xodWjI3k7Fu8ycxSQ8</string>
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyCN2uWpsGjyPiLlsiUz5EjMuPvpBqi7NLk</string>
+    <string name="google_storage_bucket" translatable="false">tech-orbidi-development.appspot.com</string>
+    <string name="project_id" translatable="false">tech-orbidi-development</string>
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+    </style>
+    <style name="BootTheme" parent="Theme.BootSplash">
+        <item name="bootSplashBackground">@color/bootsplash_background</item>
+        <item name="bootSplashLogo">@drawable/bootsplash_logo</item>
+        <item name="postBootSplashTheme">@style/AppTheme</item>
+    </style>
+</resources>
